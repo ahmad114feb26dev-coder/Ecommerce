@@ -1,0 +1,121 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Navbar Container - Dark Theme & Pill Shape */
+.navbar {
+  width: 100%;
+    max-width: 1300px; 
+    height: 75px;
+    background: #111111; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 40px;
+    margin: 10px auto; /* Ye navbar ko horizontally center rakhega */
+    border-radius: 50px; 
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.5);
+    
+    /* 👇 Yahan changes kiye hain 👇 */
+  position: fixed;    /* 'absolute' ki jagah 'fixed' laga diya hai */
+    top: 0;             /* Screen ke top se stick rahega */
+    left: 0;
+    right: 0;
+    z-index: 1000;     /* Ye ensure karega ke navbar baqi elements se upar nazar aaye */
+}
+/* Logo Styling */
+.logo h2 {
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 24px;
+    font-weight: 800;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+/* Logo ke pehle harf (T) ko green karne ke liye */
+.logo h2::first-letter {
+    color: #34ed82;
+    font-size: 28px;
+}
+
+/* Navigation Links */
+.navLinks {
+    display: flex;
+    gap: 35px;
+}
+
+.navLinks a {
+    text-decoration: none;
+    color: #e0e0e0;
+    font-size: 16px;
+    font-weight: 700;
+    transition: 0.3s;
+    cursor: pointer; /* React ke bina href wale a tags ke liye zaroori */
+}
+
+.navLinks a:hover {
+    color: #ea7d00; 
+}
+
+/* Buttons Section */
+.buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.loginBtn {
+    width: 90px;
+    height: 42px;
+    border: 2px solid #34ed82; 
+    background: transparent;
+    color: #34ed82;
+    border-radius: 25px; 
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.loginBtn:hover {
+    background: #34ed82;
+    color: #111111;
+}
+
+.signupBtn {
+    width: 100px;
+    height: 42px;
+    background: #34ed82; 
+    color: #111111;
+    border: none;
+    border-radius: 25px; 
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.signupBtn:hover {
+    background: #2bcf6f; 
+}
+
+/* Mobile Responsive Design */
+@media(max-width: 900px) {
+    .navbar {
+        width: 95%;
+        padding: 20px;
+        flex-direction: column;
+        height: auto;
+        gap: 20px;
+        border-radius: 20px;
+    }
+
+    .navLinks {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+}

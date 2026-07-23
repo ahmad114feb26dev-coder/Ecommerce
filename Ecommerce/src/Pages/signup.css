@@ -1,0 +1,141 @@
+/* Note: .modal-overlay aur .close-btn LoginModal.css mein bhi hain, 
+   agar aap dono ek hi page par use kar rahe hain to yahan repeat karne ka koi nuqsan nahi. */
+
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(4px);
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.4s ease;
+}
+
+.modal-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Signup Form Modal */
+.signup-slide-box {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: 450px;
+    max-height: 90vh; /* Agar screen choti ho to bahar na jaye */
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+    z-index: 1001;
+    
+    /* Animation start position (Right side) */
+    transform: translate(150%, -50%);
+    opacity: 0;
+    visibility: hidden;
+    
+    transition: transform 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55), 
+                opacity 0.4s ease, visibility 0.4s ease;
+}
+
+.signup-slide-box.active {
+    transform: translate(-50%, -50%);
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Scroll feature for form elements if it gets too long */
+.signup-form-scroll {
+    max-height: 65vh;
+    overflow-y: auto;
+    padding-right: 10px; /* Scrollbar ke liye space */
+}
+
+/* Custom Scrollbar for form */
+.signup-form-scroll::-webkit-scrollbar {
+    width: 6px;
+}
+.signup-form-scroll::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 10px;
+}
+
+/* Form Fields Styling */
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    font-weight: 500;
+    font-size: 14px;
+    color: #333;
+}
+
+.input-group label span {
+    color: red;
+}
+
+.input-group .Fields {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.input-group .Fields:focus {
+    outline: none;
+    border-color: #e16900;
+    box-shadow: 0 0 5px rgba(225, 105, 0, 0.3);
+}
+
+.error-text {
+    color: red;
+    font-size: 12px;
+    margin-top: 3px;
+    display: block;
+}
+
+/* Buttons */
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background: #ffc042;
+    color: #1a1a1a;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.submit-btn:hover:not(:disabled) {
+    background: #e16900;
+    color: white;
+}
+
+.submit-btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.switch-btn {
+    background: transparent;
+    border: none;
+    color: #e16900;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.switch-btn:hover {
+    text-decoration: underline;
+}

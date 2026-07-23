@@ -1,0 +1,140 @@
+/* Container ko screen ke center me laane ke liye aur background color ke liye */
+.Container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #111111;; /* Soft modern background */
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main Form Card */
+.main {
+  background: #ffffff;
+  width: 100%;
+  max-width: 500px;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08); /* Soft 3D shadow */
+}
+
+.main h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-top: 0;
+  margin-bottom: 30px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* Form Group Spacing */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  color: #34495e;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.form-group label span {
+  color: #e74c3c; /* Red color for required asterisk */
+  margin-left: 3px;
+}
+
+/* Input Fields Design */
+.Fields {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #dcdde1;
+  border-radius: 8px;
+  font-size: 15px;
+  color: #2f3640;
+  background-color: #fcfcfc;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+/* Input Focus Effect */
+.Fields:focus {
+  border-color: #3498db;
+  background-color: #ffffff;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+
+/* Custom File Upload Styling */
+.file-upload-wrapper {
+  display: flex;
+  align-items: center;
+  border: 1px dashed #bdc3c7;
+  padding: 8px;
+  border-radius: 8px;
+  background-color: #f8f9fa;
+  transition: all 0.3s ease;
+}
+
+.file-upload-wrapper:hover {
+  border-color: #3498db;
+}
+
+.file-upload-btn {
+  background-color: #ecf0f1;
+  border: 1px solid #bdc3c7;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #2c3e50;
+  transition: background 0.3s ease;
+  margin-right: 12px;
+}
+
+.file-upload-btn:hover {
+  background-color: #dfe6e9;
+}
+
+.file-name-display {
+  border: none;
+  background: transparent;
+  width: 100%;
+  color: #7f8c8d;
+  font-size: 14px;
+  outline: none;
+}
+
+.file-hint {
+  display: block;
+  margin-top: 5px;
+  font-size: 12px;
+  color: #95a5a6;
+}
+
+/* Submit Button Design */
+.ButtSetter {
+  margin-top: 30px;
+}
+
+.ButtSetter button {
+  width: 100%;
+  background: linear-gradient(135deg, #3498db, #2980b9); /* Attractive Gradient */
+  color: #ffffff;
+  border: none;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(52, 152, 219, 0.3);
+}
+
+.ButtSetter button:hover {
+  background: linear-gradient(135deg, #2980b9, #1f6391);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(52, 152, 219, 0.4);
+}

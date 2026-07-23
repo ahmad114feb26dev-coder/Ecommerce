@@ -1,0 +1,208 @@
+/* --- Overlay & Modal Structure --- */
+.daraz-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    font-family: Arial, sans-serif;
+}
+
+.daraz-modal-content {
+    background: #f5f5f5; /* Daraz ka light gray background */
+    width: 95%;
+    max-width: 600px;
+    height: 85vh; /* Screen ka 85% hissa */
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.daraz-modal-header {
+    background: white;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.daraz-modal-header h2 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.daraz-close-btn {
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: #888;
+}
+
+/* --- Scrollable Body --- */
+.daraz-modal-body {
+    padding: 15px;
+    overflow-y: auto;
+    flex: 1;
+}
+
+.daraz-empty-orders {
+    text-align: center;
+    color: #777;
+    margin-top: 50px;
+}
+
+/* --- Single Order Card --- */
+.daraz-order-card {
+    background: white;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    padding: 15px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.daraz-order-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.daraz-order-id {
+    font-size: 0.85rem;
+    color: #555;
+    font-weight: bold;
+}
+
+/* Status Badges */
+.daraz-status {
+    font-size: 0.8rem;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+.badge-pending { color: #f85606; background: #fff0e6; } /* Daraz Orange */
+.badge-shipped { color: #1890ff; background: #e6f7ff; }
+.badge-delivered { color: #52c41a; background: #f6ffed; }
+
+/* --- Products List inside Order --- */
+.daraz-item-row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.daraz-item-img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid #eee;
+}
+
+.daraz-item-details {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.daraz-item-title {
+    margin: 0 0 5px 0;
+    font-size: 0.95rem;
+    color: #333;
+    line-height: 1.4;
+    /* Truncate long text */
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.daraz-item-seller {
+    margin: 0;
+    font-size: 0.75rem;
+    color: #999;
+}
+
+.daraz-item-price-qty {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 5px;
+}
+
+.daraz-item-price {
+    color: #f85606; /* Daraz Orange */
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.daraz-item-qty {
+    font-size: 0.85rem;
+    color: #666;
+}
+
+/* --- Shipping Info Box --- */
+.daraz-shipping-box {
+    background: #f9f9f9;
+    border: 1px dashed #ddd;
+    border-radius: 6px;
+    padding: 12px;
+    margin-bottom: 15px;
+}
+
+.daraz-shipping-box h4 {
+    margin: 0 0 8px 0;
+    font-size: 0.85rem;
+    color: #333;
+}
+
+.shipping-text p {
+    margin: 3px 0;
+    font-size: 0.85rem;
+    color: #555;
+}
+
+.ship-phone {
+    color: #888;
+}
+
+.ship-method {
+    margin-top: 6px !important;
+    font-weight: bold;
+    color: #f85606; /* Daraz Orange */
+}
+
+/* --- Footer (Total) --- */
+.daraz-order-footer {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+    border-top: 1px solid #eee;
+    padding-top: 12px;
+}
+
+.total-text {
+    font-size: 0.9rem;
+    color: #333;
+}
+
+.total-price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #f85606; /* Daraz Orange */
+}

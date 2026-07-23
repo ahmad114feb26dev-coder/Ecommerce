@@ -1,0 +1,220 @@
+/* Overlay Background */
+.pd-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.7);
+    z-index: 2000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Modal Content Box */
+.pd-modal-content {
+    background: #fff;
+    width: 95%;
+    max-width: 1100px;
+    border-radius: 12px;
+    position: relative;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    color: #333;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+.pd-close-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    color: #888;
+}
+
+.pd-close-btn:hover { color: #000; }
+
+/* 3-Column Grid */
+.pd-grid {
+    display: flex;
+    gap: 30px;
+}
+
+/* Left: Image */
+.pd-image-section {
+    flex: 1;
+    max-width: 350px;
+}
+.pd-image-section img {
+    width: 100%;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+/* Center: Info */
+.pd-info-section {
+    flex: 1.5;
+}
+.pd-title {
+    font-size: 1.2rem;
+    margin: 0 0 10px;
+    line-height: 1.4;
+}
+.pd-rating {
+    font-size: 0.9rem;
+    color: #ff9900;
+    margin-bottom: 20px;
+}
+.pd-reviews {
+    color: #666;
+    margin-left: 10px;
+}
+
+.pd-price-box {
+    border: 1px solid #ffe3b3;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+.pd-bundle-header {
+    background: #ffeb99;
+    padding: 10px 15px;
+    font-size: 1.1rem;
+    display: flex;
+    justify-content: space-between;
+}
+.pd-price-body {
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.pd-currency {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+.pd-amount {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+.pd-badge {
+    background: #ffe6e6;
+    color: #cc0000;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    margin-left: 15px;
+}
+.pd-tax-info {
+    padding: 0 15px 15px;
+    color: #888;
+    font-size: 0.85rem;
+    margin: 0;
+}
+
+.pd-bundle-selection {
+    margin-top: 20px;
+}
+.pd-bundle-img-box {
+    width: 60px;
+    height: 60px;
+    border: 2px solid transparent;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-top: 10px;
+    cursor: pointer;
+}
+.pd-bundle-img-box.active { border-color: #ff6b00; }
+.pd-bundle-img-box img { width: 100%; height: 100%; object-fit: cover; }
+
+/* Right: Action Box */
+.pd-action-section {
+    flex: 1;
+    max-width: 300px;
+    background: #fafafa;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+.pd-trust-badge {
+    margin-bottom: 20px;
+}
+.pd-choice {
+    background: #ffeb99;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    margin-right: 5px;
+}
+.pd-commit { color: #008a00; font-weight: bold; font-size: 0.9rem; }
+
+.pd-perks {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 20px 0;
+}
+.pd-perks li {
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+}
+.pd-perks p {
+    color: #666;
+    margin: 5px 0 0 20px;
+    font-size: 0.8rem;
+}
+
+.pd-quantity-area {
+    margin-bottom: 20px;
+    margin-top: auto;
+}
+.pd-qty-selector {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 10px 0;
+}
+.pd-qty-selector button {
+    width: 30px;
+    height: 30px;
+    border: 1px solid #ccc;
+    background: #fff;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+.pd-qty-selector span { font-weight: bold; }
+.pd-max-qty { color: #888; font-size: 0.8rem; }
+
+.pd-add-btn {
+    background: #e60023; /* Red color matching the image */
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.pd-add-btn:hover { background: #cc001d; }
+
+.pd-description {
+  font-size: 14px;
+  color: #555;
+  margin-top: 8px;
+  margin-bottom: 15px;
+  line-height: 1.5;
+  font-weight: 500;
+}

@@ -1,0 +1,75 @@
+/* --- Background Blur Overlay --- */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(4px);
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.4s ease;
+}
+
+.modal-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* --- Slide-in Login Box --- */
+.login-slide-box {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    background: white;
+    padding: 35px 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+    z-index: 1001;
+    
+    /* Pehle se right side par chupa hua hai (150%) */
+    transform: translate(150%, -50%);
+    opacity: 0;
+    visibility: hidden;
+    
+    /* Animation ki timing aur bounce effect */
+    transition: transform 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55), 
+                opacity 0.4s ease, 
+                visibility 0.4s ease;
+}
+
+/* Jab form open ho to center mein aa jaye */
+.login-slide-box.active {
+    transform: translate(-50%, -50%);
+    opacity: 1;
+    visibility: visible;
+}
+
+/* --- Close Button --- */
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: transparent;
+    border: none;
+    font-size: 24px;
+    color: #666;
+    cursor: pointer;
+    transition: transform 0.2s, color 0.2s;
+}
+
+.close-btn:hover {
+    color: #e74c3c;
+    transform: scale(1.1);
+}
+
+/* Responsive (Mobile par full width lagay) */
+@media screen and (max-width: 500px) {
+    .login-slide-box {
+        width: 90%;
+        padding: 20px;
+    }
+}
